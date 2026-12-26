@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ram Ratan Verma | Full-Stack & Java/Spring Boot Engineer</title>
+<meta name="description" content="Portfolio of Ram Ratan Verma, Full-Stack and Java/Spring Boot Engineer in Mumbai.">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+
+<style>
+body{font-family:Inter,sans-serif;background:#0a1020;color:#b8c2d9}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;color:#f4f7ff}
+h2{font-size:1.9rem;margin-bottom:1.5rem}
+section{padding:4rem 0;border-top:1px solid #1e2a47;scroll-margin-top:3rem}
+.btn{border:1px solid #2c3b63;border-radius:.5rem;padding:.6rem 1.1rem;color:#f4f7ff}
+.btn:hover,.btn:focus-visible{border-color:#5eead4;color:#5eead4}
+.tag{display:inline-block;background:#141d35;border-radius:.35rem;padding:.2rem .6rem;margin:0 .35rem .4rem 0;font-size:.8rem;color:#cfe9ff}
+ul.pts{list-style:disc;padding-left:1.1rem;margin:.75rem 0 1rem}
+.node{border:1px solid #2c3b63;border-radius:.5rem;padding:.6rem;text-align:center;color:#f4f7ff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+</style>
+</head>
+
+
+<body>
+<nav class="sticky top-0 z-10 bg-[#0a1020]/90 backdrop-blur">
+<div class="max-w-5xl mx-auto px-5 py-3 flex flex-wrap gap-x-5 text-sm">
+<a href="#top" class="mr-auto font-bold text-white">Ram Ratan Verma</a>
+<a href="#stack">Stack</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</div>
+</nav>
+<main id="top" class="max-w-5xl mx-auto px-5">
+<header class="py-20 grid md:grid-cols-[3fr_2fr] gap-12 items-center">
+<div>
+<h1 class="text-5xl md:text-6xl font-bold">Ram Ratan Verma</h1>
+<p class="mt-4 text-xl text-[#5eead4]">Full-Stack & Java/Spring Boot Engineer</p>
+<p class="mt-4 max-w-xl">I build event-driven backend services and React front ends for healthcare workflows. MCA 2026, CGPA 9.24.</p>
+<div class="mt-8 flex flex-wrap gap-3">
+<a class="btn gh" hidden target="_blank" rel="noopener">GitHub</a>
+<a class="btn li" hidden target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="mailto:ramratanv130@gmail.com">Email</a>
+<a class="btn" href="SDE_Java_new.pdf" download>Resume</a>
+</div>
+</div>
+<div class="text-sm" aria-label="Event flow of the radiology worklist platform">
+<div class="node">Imaging study</div>
+<div class="h-6 w-px bg-[#5eead4] mx-auto"></div>
+<div class="node !border-[#5eead4]">RabbitMQ topic exchange</div>
+<div class="h-6 w-px bg-[#5eead4] mx-auto"></div>
+<div class="grid grid-cols-3 gap-2 text-xs"><div class="node">Prioritization</div><div class="node">Assignment</div><div class="node">Timeline</div></div>
+</div>
+</header>
+
+<section id="stack">
+<h2>Tech stack</h2>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div><h3 class="mb-2">Languages</h3><p data-t="Java,JavaScript,TypeScript,Python,SQL,C"></p></div>
+<div><h3 class="mb-2">Backend</h3><p data-t="Spring Boot,REST APIs,Node.js,Express.js,WebSocket/STOMP,JWT Authentication"></p></div>
+<div><h3 class="mb-2">Messaging & architecture</h3><p data-t="RabbitMQ,Event-Driven Architecture,Layered Architecture,Optimistic Concurrency"></p></div>
+<div><h3 class="mb-2">Frontend</h3><p data-t="React.js,Material UI,React Query,HTML5,Tailwind CSS"></p></div>
+<div><h3 class="mb-2">Databases & ORM</h3><p data-t="PostgreSQL,MySQL,MongoDB,Prisma,Firebase"></p></div>
+<div><h3 class="mb-2">Tools & DevOps</h3><p data-t="Docker,Git,GitHub,Postman,Jira,Jenkins"></p></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<article class="border-l-2 border-[#5eead4] pl-5 mb-10">
+<h3 class="text-xl">Consultant, CitiusTech (Healthcare IT)</h3>
+<p class="text-sm">Jul 2026 – Present, Mumbai</p>
+<ul class="pts">
+<li>Built an event-driven radiology worklist platform that prioritizes imaging studies and recommends radiologists by specialty and workload, explaining every decision in plain language.</li>
+<li>Designed a RabbitMQ topic exchange with 8 event types, 3 independent consumers and a 60-second SLA monitor, using manual acks and failure auditing.</li>
+<li>Developed 14 layered REST endpoints with validation, central error handling, transactions and optimistic concurrency (HTTP 409 on conflicts).</li>
+<li>Modeled a 6-table PostgreSQL schema with versioned Prisma migrations and full audit trail; built dashboard KPIs, SLA countdowns and timeline views in React.</li>
+<li>Applied Java/Spring Boot and Docker practices from CitiusTech’s engineering program, running PostgreSQL and RabbitMQ in Docker.</li>
+</ul>
+<p data-t="Java,Spring Boot,Docker,React,Node.js,RabbitMQ,PostgreSQL,Prisma"></p>
+</article>
+<article class="border-l-2 border-[#2c3b63] pl-5">
+<h3 class="text-xl">Software Development Intern, Sportz Interactive</h3>
+<p class="text-sm">Jan 2026 – Jun 2026, Mumbai</p>
+<ul class="pts">
+<li>Built reusable React components and integrated REST APIs into a full-stack sports application, improving UI consistency.</li>
+<li>Debugged and tested features in an Agile Scrum team, joined code reviews and supported deployments.</li>
+</ul>
+</article>
+</section>
+
+<section id="projects">
+<h2>Featured projects</h2>
+<div class="grid md:grid-cols-3 gap-5">
+<article class="border border-[#1e2a47] rounded-xl p-5">
+<h3 class="text-lg">AI-Powered Personal Finance Tracker</h3>
+<ul class="pts text-sm"><li>Expense tracking, budgeting and analytics dashboards.</li><li>JWT-secured REST APIs.</li><li>Scikit-Learn models for spending analysis and predictive insights.</li></ul>
+<p data-t="React,Node.js,Express.js,MongoDB,Python,Scikit-Learn"></p>
+</article>
+<article class="border border-[#1e2a47] rounded-xl p-5">
+<h3 class="text-lg">Code-Sync</h3>
+<ul class="pts text-sm"><li>Real-time multi-user code editing with cursor sync, file management and group chat.</li><li>REST APIs for collaborative sessions.</li><li>AI-assisted code generation, code execution and shared whiteboard.</li></ul>
+<p data-t="Java,Spring Boot,React,TypeScript,WebSocket (STOMP)"></p>
+</article>
+<article class="border border-[#1e2a47] rounded-xl p-5">
+<h3 class="text-lg">E-Learning Management System</h3>
+<ul class="pts text-sm"><li>Role-based platform for students, instructors and administrators.</li><li>Course management, enrollment and academic content.</li><li>Modular REST services with authentication.</li></ul>
+<p data-t="Java,Spring Boot,MySQL,REST APIs"></p>
+</article>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<h3>MCA, Bhartiya Vidya Bhavan’s Sardar Patel Institute of Technology, Mumbai</h3>
+<p class="mb-5">2024 – 2026, CGPA 9.24</p>
+<h3>B.Sc. (Hons.) Physics, Aligarh Muslim University, Aligarh</h3>
+<p>2020 – 2023, CGPA 7.68</p>
+</section>
+</main>
+
+<footer id="contact" class="border-t border-[#1e2a47] py-14 text-center px-5">
+<h2>Let’s talk</h2><br
+<a class="btn" href="mailto:ramratanv130@gmail.com">ramratanv130@gmail.com</a>
+<div class="mt-6 flex justify-center gap-5"><a class="gh" hidden>GitHub</a><a class="li" hidden>LinkedIn</a></div>
+</footer>
+
+<script>
+const LINKEDIN = "https://www.linkedin.com/in/ram-ratan-verma-957813262/";
+const user = location.hostname.endsWith(".github.io") ? location.hostname.split(".")[0] : "";
+const link = (c, url) => url && document.querySelectorAll(c).forEach(a => { a.href = url; a.hidden = false; });
+link(".gh", user && "https://github.com/" + user);
+link(".li", LINKEDIN);
+document.querySelectorAll("[data-t]").forEach(p => p.innerHTML = p.dataset.t.split(",").map(t => `<span class="tag">${t}</span>`).join(""));
+</script>
+<script src="animations.js"></script>
+</body>
+</html>
